@@ -6,8 +6,6 @@ A secure e-commerce website developed using ReactJS for the frontend, NodeJs for
 
 ## Requirements
 To run this project, install it locally using npm:
-
-- git clone git@github.com:suhassalian27/E-Commerce-Website-using-ReactJS-NodeJS.git
 ```
   $ cd E-Commerce-Website-using-ReactJS-NodeJS
 ```
